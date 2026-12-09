@@ -15580,13 +15580,7 @@
       "recipients": [
         "pa@boonemo.gov",
         "AnimalControl@CoMo.gov",
-        "Mayor@CoMo.gov",
         "Cmo@CoMo.gov",
-        "Ward2@CoMo.gov",
-        "Ward3@CoMo.gov",
-        "Ward4@CoMo.gov",
-        "Ward5@CoMo.gov",
-        "Ward6@CoMo.gov",
         "CityClerk@CoMo.gov"
       ],
       "phones": [],
@@ -15637,7 +15631,7 @@
       "hidden": false,
       "postToUpdates": true,
       "createdAt": "2026-12-08T21:23:50Z",
-      "updatedAt": "2026-12-08T21:23:50Z"
+      "updatedAt": "2026-12-09T21:01:14Z"
     }
   ]
 }
