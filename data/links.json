@@ -15678,6 +15678,57 @@
       "postToUpdates": true,
       "createdAt": "2026-12-10T21:02:23Z",
       "updatedAt": "2026-12-10T21:02:23Z"
+    },
+    {
+      "ctaType": "email",
+      "updateIncludeEmail": false,
+      "updateSummary": "",
+      "updateDate": "",
+      "updateStatus": "",
+      "caseId": "justice-for-poppy",
+      "slug": "justice-for-poppy-20261212",
+      "status": "recent",
+      "role": "original",
+      "title": "Justice For Poppy",
+      "mailtoSubject": "Justice For Poppy: Charge Everyone Involved in the Torture of an Opossum at Murray State",
+      "summary": "",
+      "description": "",
+      "descriptionLong": "",
+      "mailtoBody": "To whom it may concern,\n\nOn November 11, 2026, members of the Lambda Chi Alpha chapter at Murray State University tortured and killed an opossum at their fraternity house in Murray, Kentucky. Video shared in Snapchat group chats shows her being tormented with garden tools and sticks, caged and shaken, stabbed, struck with bricks, shot, doused with gasoline and set on fire while alive. Her remains were then fed to the house dog.\n\nKRS 525.130(1)(a) makes torturing any animal other than a dog or cat cruelty to animals in the second degree. No hunting or pest-control exemption covers deliberate torture carried out and filmed for entertainment. One expelled member and a suspended chapter are not accountability for an act that took several people to carry out.\n\nI demand:\n\n1: Criminal charges under KRS 525.130 against every person who took part, not one student.\n2: Immediate preservation of the Snapchat footage, group chats and devices involved, and identification of everyone present.\n3: Review of every additional charge the evidence supports, including the use of a firearm and fire at the property.\n4: A welfare check on the house dog, Bubba.\n5: Permanent withdrawal of university recognition for the Lambda Chi Alpha chapter at Murray State, and expulsion from the fraternity of every member involved.\n6: Student conduct sanctions up to and including expulsion for every Murray State student involved.\n7: A public statement from each agency and full transparency on findings, charges and outcomes, with updates sent to contact@hallieforanimals.org.\n\nVideo evidence: https://drive.google.com/file/d/1a-gAT1MIBGZu7BqzL8dtK66PLJPzf-Jx/view?usp=sharing\n\nSincerely,",
+      "recipients": [
+        "samuel.bierds@murrayky.gov",
+        "angel.clere@murrayky.gov",
+        "murryattorney@gmail.com",
+        "n.knight@callkyso.com",
+        "thunt2@murraystate.edu",
+        "mnesbitt2@murraystate.edu",
+        "officeofadmin@lambdachi.org",
+        "healthandwellness@lambdachi.org"
+      ],
+      "phones": [],
+      "callScript": "I'm calling to report the torture and killing of an opossum by members of Lambda Chi Alpha at Murray State University on November 11, 2026, which was filmed and shared on Snapchat. I'm asking that every person involved be charged under KRS 525.130 and that the findings be made public.",
+      "videoEmbedUrl": "https://drive.google.com/file/d/1a-gAT1MIBGZu7BqzL8dtK66PLJPzf-Jx/preview",
+      "evidenceUrl": "",
+      "shortlinkUrl": "https://go.hallieforanimals.org/t/justice-for-poppy-20261212",
+      "caption": "",
+      "captionBuilder": {
+        "type": "cta",
+        "subtype": "empty",
+        "targets": "",
+        "state": "",
+        "city": "",
+        "country": "",
+        "dial": "",
+        "phones": []
+      },
+      "nonEmailActionUrl": "",
+      "nonEmailActionText": "",
+      "actionUrl": "",
+      "actionText": "",
+      "hidden": false,
+      "postToUpdates": true,
+      "createdAt": "2026-12-12T16:51:30Z",
+      "updatedAt": "2026-12-12T16:51:30Z"
     }
   ]
 }
