@@ -16227,6 +16227,50 @@
       "postToUpdates": true,
       "createdAt": "2026-12-20T15:45:23Z",
       "updatedAt": "2026-12-21T01:21:15Z"
+    },
+    {
+      "ctaType": "email",
+      "updateIncludeEmail": false,
+      "updateSummary": "",
+      "updateDate": "",
+      "updateStatus": "",
+      "caseId": "prosecute-samuel-damele",
+      "slug": "prosecute-samuel-damele-20261221",
+      "status": "recent",
+      "role": "original",
+      "title": "Prosecute Samuel Damele",
+      "mailtoSubject": "Prosecute Samuel Damele: No Plea Deal That Drops the Felonies",
+      "summary": "",
+      "description": "",
+      "descriptionLong": "",
+      "mailtoBody": "To whom it may concern,\n\nOn December 15, 2026, Bandit, Valkyrie, Titus, and Murphy were shot dead in their kennels at a campsite near Ditto Creek Road. They could not run, hide, or defend themselves.\n\nAccording to the probable cause affidavit, Samuel Damele admitted to shooting all four dogs and said he did it to be malicious. Investigators recovered 10 spent casings near the kennels and two rifles hidden under a chicken coop.\n\nHe faces five felonies and four misdemeanors. The four animal cruelty counts are the misdemeanors. If the felonies are bargained away, four deliberate killings become a misdemeanor case.\n\nI demand that your office:\n\n1: Prosecute all nine counts to the fullest extent of Idaho law.\n2: Refuse any plea deal that drops or reduces the felony charges.\n3: Keep a separate count for each dog, with Bandit, Valkyrie, Titus, and Murphy each named on the record.\n4: Seek the maximum sentence on every count, served consecutively.\n5: Seek full restitution for Samuel Tanner, and ensure he is heard before any plea deal and at sentencing.\n6: Seek a ban on owning, possessing, or caring for animals as a condition of any probation.\n7: Release a public statement on the status of this case, with full transparency on any plea offer and its outcome.\n8: Send updates on this case to contact@hallieforanimals.org\n\nFour dogs were killed. The outcome must account for all four.\n\nSincerely,",
+      "recipients": [
+        "slott@elmorecountyid.gov"
+      ],
+      "phones": [],
+      "callScript": "",
+      "videoEmbedUrl": "",
+      "evidenceUrl": "",
+      "shortlinkUrl": "https://go.hallieforanimals.org/t/prosecute-samuel-damele-20261221",
+      "caption": "",
+      "captionBuilder": {
+        "type": "",
+        "subtype": "empty",
+        "targets": "",
+        "state": "",
+        "city": "",
+        "country": "",
+        "dial": "",
+        "phones": []
+      },
+      "nonEmailActionUrl": "",
+      "nonEmailActionText": "",
+      "actionUrl": "",
+      "actionText": "",
+      "hidden": false,
+      "postToUpdates": true,
+      "createdAt": "2026-12-21T23:20:33Z",
+      "updatedAt": "2026-12-21T23:20:33Z"
     }
   ]
 }
