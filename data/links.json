@@ -16507,7 +16507,6 @@
       "recipients": [
         "info@tbilisi.gov.ge",
         "info@ama.gov.ge",
-        "info@nfa.gov.ge",
         "contact@parliament.ge",
         "info@ombudsman.ge",
         "embgeo.usa@mfa.gov.ge",
@@ -16536,7 +16535,7 @@
       "hidden": false,
       "postToUpdates": true,
       "createdAt": "2026-12-26T21:58:10Z",
-      "updatedAt": "2026-12-26T21:58:10Z"
+      "updatedAt": "2026-12-27T06:57:14Z"
     },
     {
       "ctaType": "email",
